@@ -1,0 +1,42 @@
+# Semantic Search Engine - Python Dependencies
+# 
+# This file contains all the required Python packages for the BBC News
+# Semantic Search Engine project.
+#
+# Installation:
+#   pip install -r requirements.txt
+
+# Natural Language Processing
+nltk>=3.8.1
+# NLTK Data packages required (install separately):
+# - punkt (tokenization)
+# - wordnet (semantic relations)
+# - averaged_perceptron_tagger (POS tagging)
+# - omw-1.4 (Open Multilingual Wordnet)
+
+# Data Processing and Analysis
+pandas>=2.0.0
+
+# Apache SOLR Interface
+pysolr>=3.9.0
+
+# HTTP Requests (dependency for pysolr and CoreNLP)
+requests>=2.31.0
+
+# Note: Additional External Dependencies
+# ======================================
+# 
+# 1. Apache SOLR (v8.x or higher)
+#    - Download from: https://solr.apache.org/downloads.html
+#    - Required cores: task2, task3, task4
+#    - Default port: 8983
+#
+# 2. Stanford CoreNLP Server (v4.x or higher)
+#    - Download from: https://stanfordnlp.github.io/CoreNLP/
+#    - Required for dependency parsing (Task 3 & 4)
+#    - Default port: 9000
+#    - Start command: java -mx4g -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000
+#
+# 3. Java Runtime Environment (JRE 11 or higher)
+#    - Required for Stanford CoreNLP
+#    - Download from: https://www.oracle.com/java/technologies/downloads/
