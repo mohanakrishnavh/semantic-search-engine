@@ -1,5 +1,7 @@
 # Semantic Search Engine
 
+[![CI](https://github.com/mohanakrishnavh/semantic-search-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/mohanakrishnavh/semantic-search-engine/actions/workflows/ci.yml)
+
 **Authors:** Deepak Shanmugam, Mohanakrishna V H, Vidya Sri Mani
 
 ## Table of Contents
